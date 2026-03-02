@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Stats preview card component</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Lexend+Deca&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="main inter">
+    <figure class="main-image">
+      <picture>
+        <!-- (desktop, >= 1120px) -->
+        <source media="(min-width: 1120px)" srcset="./images/image-header-desktop.jpg">
+        <!-- (mobile, < 1120px) -->
+        <img src="./images/image-header-mobile.jpg" alt="Descripción de la imagen">
+      </picture>
+    </figure>
+    <div class="main-content">
+      <h1>Get <strong>insights</strong> that help your business grow.</h1>
+      <p>Discover the benefits of data analytics and make better decisions regarding revenue, customer experience, and overall efficiency.</p>
+      <section class="stats lexend-deca" aria-label="Business performance statistics">
+        <ul>
+          <li><strong class="inter">10k+</strong> <span>companies</span></li>
+          <li><strong class="inter">314</strong> <span>templates</span></li>
+          <li><strong class="inter">12m+</strong> <span>queries</span></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
