@@ -7,7 +7,6 @@
   font-style: normal;
 }
 
-
 .lexend-deca {
   font-family: "Lexend Deca", sans-serif;
   font-optical-sizing: auto;
@@ -28,17 +27,17 @@ ul {
 /* Colors */
 :root {
 
-/* Primary */
+  /* Primary */
 
---navy-950: hsl(233, 47%, 7%); /* (main background) */
---blue-950: hsl(244, 37%, 16%); /* (card background) */
---purple-500: hsl(277, 64%, 61%); /* (accent) */
+  --navy-950: hsl(233, 47%, 7%); /* (main background) */
+  --blue-950: hsl(244, 37%, 16%); /* (card background) */
+  --purple-500: hsl(277, 64%, 61%); /* (accent) */
 
-/* Neutral */
+  /* Neutral */
 
---white-heading: hsl(0, 0%, 100%); /* (main heading, stats) */
---white-paragraph: hsla(0, 0%, 100%, 0.75); /* (main paragraph) */
---white-stat: hsla(0, 0%, 100%, 0.6); /* (stat headings) */
+  --white-heading: hsl(0, 0%, 100%); /* (main heading, stats) */
+  --white-paragraph: hsla(0, 0%, 100%, 0.75); /* (main paragraph) */
+  --white-stat: hsla(0, 0%, 100%, 0.6); /* (stat headings) */
 }
 
 body {
@@ -60,6 +59,17 @@ body {
   overflow: hidden;
   text-align: center;
   background-color: var(--blue-950);
+}
+
+.main-image {
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: hsla(277, 97%, 23%, 0.603);
+  z-index: 10;
 }
 
 img {
